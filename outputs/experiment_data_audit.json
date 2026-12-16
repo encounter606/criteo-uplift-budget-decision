@@ -1,0 +1,56 @@
+{
+  "status": "pass",
+  "checks": {
+    "required_columns": true,
+    "expected_sample_size": true,
+    "no_missing_values": true,
+    "binary_labels": true,
+    "both_assignment_groups_present": true,
+    "no_recorded_control_exposure": true
+  },
+  "missing_columns": [],
+  "limits": [
+    "The original planned allocation ratio is unavailable; SRM is not assessed."
+  ],
+  "expected_rows": 300000,
+  "row_count": 300000,
+  "null_counts": {
+    "f0": 0,
+    "f1": 0,
+    "f2": 0,
+    "f3": 0,
+    "f4": 0,
+    "f5": 0,
+    "f6": 0,
+    "f7": 0,
+    "f8": 0,
+    "f9": 0,
+    "f10": 0,
+    "f11": 0,
+    "treatment": 0,
+    "conversion": 0,
+    "visit": 0,
+    "exposure": 0
+  },
+  "invalid_label_counts": {
+    "treatment": 0,
+    "conversion": 0,
+    "visit": 0,
+    "exposure": 0
+  },
+  "groups": [
+    {
+      "treatment": 0,
+      "users": 44880,
+      "converted_users": 73,
+      "exposed_users": 0
+    },
+    {
+      "treatment": 1,
+      "users": 255120,
+      "converted_users": 779,
+      "exposed_users": 9077
+    }
+  ],
+  "source": "data/sample/criteo_300k.sqlite"
+}

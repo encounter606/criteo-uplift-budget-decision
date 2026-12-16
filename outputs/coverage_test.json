@@ -1,0 +1,513 @@
+{
+  "data": "data/model_splits/test.sqlite",
+  "candidates": 900000,
+  "model_sha256": "fd349b3110cdd65c053e018db7851ff1fe0ec5df4be43e8ab70f9903b28f36dd",
+  "tie_seed": 20261123,
+  "coverage_grid_pct": [
+    10,
+    20,
+    50,
+    100
+  ],
+  "primary_coverage_pct": 20,
+  "cumulative": {
+    "random_expected": {
+      "10": {
+        "selected_users": 90000,
+        "per_10k_selected": 11.661971504717485,
+        "ci95_per_10k_selected": [
+          8.999844150175297,
+          14.32409885925967
+        ],
+        "per_10k_candidates": 1.1661971504717485,
+        "ci95_per_10k_candidates": [
+          0.8999844150175299,
+          1.432409885925967
+        ]
+      },
+      "20": {
+        "selected_users": 180000,
+        "per_10k_selected": 11.661971504717485,
+        "ci95_per_10k_selected": [
+          8.999844150175297,
+          14.32409885925967
+        ],
+        "per_10k_candidates": 2.332394300943497,
+        "ci95_per_10k_candidates": [
+          1.7999688300350598,
+          2.864819771851934
+        ]
+      },
+      "50": {
+        "selected_users": 450000,
+        "per_10k_selected": 11.661971504717485,
+        "ci95_per_10k_selected": [
+          8.999844150175297,
+          14.32409885925967
+        ],
+        "per_10k_candidates": 5.8309857523587425,
+        "ci95_per_10k_candidates": [
+          4.499922075087649,
+          7.162049429629835
+        ]
+      },
+      "100": {
+        "selected_users": 900000,
+        "per_10k_selected": 11.661971504717485,
+        "ci95_per_10k_selected": [
+          8.999844150175297,
+          14.32409885925967
+        ],
+        "per_10k_candidates": 11.661971504717485,
+        "ci95_per_10k_candidates": [
+          8.999844150175297,
+          14.32409885925967
+        ]
+      }
+    },
+    "f0_lowest": {
+      "10": {
+        "selected_users": 90000,
+        "groups": {
+          "control": {
+            "users": 13922,
+            "converted_users": 22,
+            "conversion_rate": 0.0015802327251831633
+          },
+          "eligible": {
+            "users": 76078,
+            "converted_users": 159,
+            "conversion_rate": 0.0020899603038986303
+          }
+        },
+        "per_10k_selected": 5.09727578715467,
+        "ci95_per_10k_selected": [
+          -2.25574619822238,
+          12.45029777253172
+        ],
+        "per_10k_candidates": 0.509727578715467,
+        "ci95_per_10k_candidates": [
+          -0.22557461982223803,
+          1.245029777253172
+        ]
+      },
+      "20": {
+        "selected_users": 180000,
+        "groups": {
+          "control": {
+            "users": 27984,
+            "converted_users": 40,
+            "conversion_rate": 0.001429388221841052
+          },
+          "eligible": {
+            "users": 152016,
+            "converted_users": 306,
+            "conversion_rate": 0.0020129460056836123
+          }
+        },
+        "per_10k_selected": 5.8355778384256025,
+        "ci95_per_10k_selected": [
+          0.8685815463259707,
+          10.802574130525235
+        ],
+        "per_10k_candidates": 1.1671155676851206,
+        "ci95_per_10k_candidates": [
+          0.17371630926519416,
+          2.160514826105047
+        ]
+      },
+      "50": {
+        "selected_users": 450000,
+        "groups": {
+          "control": {
+            "users": 67173,
+            "converted_users": 228,
+            "conversion_rate": 0.0033942208923228084
+          },
+          "eligible": {
+            "users": 382827,
+            "converted_users": 2135,
+            "conversion_rate": 0.005576931616631011
+          }
+        },
+        "per_10k_selected": 21.82710724308203,
+        "ci95_per_10k_selected": [
+          16.83604703821513,
+          26.818167447948923
+        ],
+        "per_10k_candidates": 10.913553621541014,
+        "ci95_per_10k_candidates": [
+          8.418023519107566,
+          13.409083723974462
+        ]
+      },
+      "100": {
+        "selected_users": 900000,
+        "groups": {
+          "control": {
+            "users": 134774,
+            "converted_users": 262,
+            "conversion_rate": 0.0019439951325923397
+          },
+          "eligible": {
+            "users": 765226,
+            "converted_users": 2380,
+            "conversion_rate": 0.003110192283064088
+          }
+        },
+        "per_10k_selected": 11.661971504717485,
+        "ci95_per_10k_selected": [
+          8.999844150175297,
+          14.32409885925967
+        ],
+        "per_10k_candidates": 11.661971504717485,
+        "ci95_per_10k_candidates": [
+          8.999844150175297,
+          14.32409885925967
+        ]
+      }
+    },
+    "conversion_highest": {
+      "10": {
+        "selected_users": 90000,
+        "groups": {
+          "control": {
+            "users": 12419,
+            "converted_users": 221,
+            "conversion_rate": 0.017795313632337547
+          },
+          "eligible": {
+            "users": 77581,
+            "converted_users": 2063,
+            "conversion_rate": 0.02659156236707441
+          }
+        },
+        "per_10k_selected": 87.96248734736865,
+        "ci95_per_10k_selected": [
+          62.100471412822635,
+          113.82450328191466
+        ],
+        "per_10k_candidates": 8.796248734736865,
+        "ci95_per_10k_candidates": [
+          6.2100471412822635,
+          11.382450328191467
+        ]
+      },
+      "20": {
+        "selected_users": 180000,
+        "groups": {
+          "control": {
+            "users": 25563,
+            "converted_users": 242,
+            "conversion_rate": 0.009466807495207917
+          },
+          "eligible": {
+            "users": 154437,
+            "converted_users": 2239,
+            "conversion_rate": 0.014497821117996336
+          }
+        },
+        "per_10k_selected": 50.310136227884186,
+        "ci95_per_10k_selected": [
+          37.02629685166571,
+          63.59397560410266
+        ],
+        "per_10k_candidates": 10.06202724557684,
+        "ci95_per_10k_candidates": [
+          7.405259370333144,
+          12.718795120820532
+        ]
+      },
+      "50": {
+        "selected_users": 450000,
+        "groups": {
+          "control": {
+            "users": 66864,
+            "converted_users": 258,
+            "conversion_rate": 0.0038585786073223258
+          },
+          "eligible": {
+            "users": 383136,
+            "converted_users": 2340,
+            "conversion_rate": 0.0061074918566775245
+          }
+        },
+        "per_10k_selected": 22.48913249355199,
+        "ci95_per_10k_selected": [
+          17.18159765955601,
+          27.79666732754796
+        ],
+        "per_10k_candidates": 11.244566246775994,
+        "ci95_per_10k_candidates": [
+          8.590798829778006,
+          13.89833366377398
+        ]
+      },
+      "100": {
+        "selected_users": 900000,
+        "groups": {
+          "control": {
+            "users": 134774,
+            "converted_users": 262,
+            "conversion_rate": 0.0019439951325923397
+          },
+          "eligible": {
+            "users": 765226,
+            "converted_users": 2380,
+            "conversion_rate": 0.003110192283064088
+          }
+        },
+        "per_10k_selected": 11.661971504717485,
+        "ci95_per_10k_selected": [
+          8.999844150175297,
+          14.32409885925967
+        ],
+        "per_10k_candidates": 11.661971504717485,
+        "ci95_per_10k_candidates": [
+          8.999844150175297,
+          14.32409885925967
+        ]
+      }
+    },
+    "uplift_highest": {
+      "10": {
+        "selected_users": 90000,
+        "groups": {
+          "control": {
+            "users": 12303,
+            "converted_users": 214,
+            "conversion_rate": 0.017394131512639195
+          },
+          "eligible": {
+            "users": 77697,
+            "converted_users": 1978,
+            "conversion_rate": 0.025457868386166777
+          }
+        },
+        "per_10k_selected": 80.63736873527581,
+        "ci95_per_10k_selected": [
+          55.01802816809904,
+          106.25670930245259
+        ],
+        "per_10k_candidates": 8.063736873527583,
+        "ci95_per_10k_candidates": [
+          5.501802816809905,
+          10.62567093024526
+        ]
+      },
+      "20": {
+        "selected_users": 180000,
+        "groups": {
+          "control": {
+            "users": 25627,
+            "converted_users": 234,
+            "conversion_rate": 0.00913099465407578
+          },
+          "eligible": {
+            "users": 154373,
+            "converted_users": 2161,
+            "conversion_rate": 0.013998561924688903
+          }
+        },
+        "per_10k_selected": 48.67567270613124,
+        "ci95_per_10k_selected": [
+          35.638195131876294,
+          61.713150280386174
+        ],
+        "per_10k_candidates": 9.735134541226248,
+        "ci95_per_10k_candidates": [
+          7.12763902637526,
+          12.342630056077237
+        ]
+      },
+      "50": {
+        "selected_users": 450000,
+        "groups": {
+          "control": {
+            "users": 66930,
+            "converted_users": 251,
+            "conversion_rate": 0.0037501867622889585
+          },
+          "eligible": {
+            "users": 383070,
+            "converted_users": 2268,
+            "conversion_rate": 0.0059205889263058975
+          }
+        },
+        "per_10k_selected": 21.70402164016939,
+        "ci95_per_10k_selected": [
+          16.47462284809607,
+          26.93342043224271
+        ],
+        "per_10k_candidates": 10.852010820084695,
+        "ci95_per_10k_candidates": [
+          8.237311424048036,
+          13.466710216121355
+        ]
+      },
+      "100": {
+        "selected_users": 900000,
+        "groups": {
+          "control": {
+            "users": 134774,
+            "converted_users": 262,
+            "conversion_rate": 0.0019439951325923397
+          },
+          "eligible": {
+            "users": 765226,
+            "converted_users": 2380,
+            "conversion_rate": 0.003110192283064088
+          }
+        },
+        "per_10k_selected": 11.661971504717485,
+        "ci95_per_10k_selected": [
+          8.999844150175297,
+          14.32409885925967
+        ],
+        "per_10k_candidates": 11.661971504717485,
+        "ci95_per_10k_candidates": [
+          8.999844150175297,
+          14.32409885925967
+        ]
+      }
+    }
+  },
+  "contrasts_at_primary_coverage": {
+    "conversion_highest_minus_random_expected": {
+      "per_10k_selected": 38.6481647231667,
+      "ci95_per_10k_selected": [
+        27.88970696140621,
+        49.4066224849272
+      ],
+      "per_10k_candidates": 7.729632944633341,
+      "ci95_per_10k_candidates": [
+        5.577941392281241,
+        9.881324496985439
+      ]
+    },
+    "conversion_highest_minus_f0_lowest": {
+      "per_10k_selected": 44.474558389458586,
+      "ci95_per_10k_selected": [
+        32.025243336347415,
+        56.92387344256976
+      ],
+      "per_10k_candidates": 8.894911677891717,
+      "ci95_per_10k_candidates": [
+        6.405048667269483,
+        11.384774688513952
+      ]
+    },
+    "uplift_highest_minus_conversion_highest": {
+      "per_10k_selected": -1.6344635217529526,
+      "ci95_per_10k_selected": [
+        -4.229035801477894,
+        0.9601087579719892
+      ],
+      "per_10k_candidates": -0.3268927043505905,
+      "ci95_per_10k_candidates": [
+        -0.8458071602955789,
+        0.19202175159439785
+      ]
+    }
+  },
+  "marginal_band_pct": [
+    20,
+    50
+  ],
+  "marginal": {
+    "random_expected": {
+      "additional_users": 270000,
+      "per_10k_selected": 11.661971504717485,
+      "ci95_per_10k_selected": [
+        8.999844150175297,
+        14.32409885925967
+      ],
+      "per_10k_candidates": 3.498591451415245,
+      "ci95_per_10k_candidates": [
+        2.6999532450525896,
+        4.297229657777901
+      ]
+    },
+    "f0_lowest": {
+      "additional_users": 270000,
+      "groups": {
+        "control": {
+          "users": 39189,
+          "converted_users": 188,
+          "conversion_rate": 0.0047972645385184615
+        },
+        "eligible": {
+          "users": 230811,
+          "converted_users": 1829,
+          "conversion_rate": 0.007924232380605778
+        }
+      },
+      "per_10k_selected": 31.269678420873163,
+      "ci95_per_10k_selected": [
+        23.531118651945064,
+        39.00823818980126
+      ],
+      "per_10k_candidates": 9.380903526261948,
+      "ci95_per_10k_candidates": [
+        7.059335595583519,
+        11.702471456940376
+      ]
+    },
+    "conversion_highest": {
+      "additional_users": 270000,
+      "groups": {
+        "control": {
+          "users": 41301,
+          "converted_users": 16,
+          "conversion_rate": 0.00038739982082758285
+        },
+        "eligible": {
+          "users": 228699,
+          "converted_users": 101,
+          "conversion_rate": 0.0004416285160844604
+        }
+      },
+      "per_10k_selected": 0.5422869525687753,
+      "ci95_per_10k_selected": [
+        -1.5418184050219703,
+        2.626392310159521
+      ],
+      "per_10k_candidates": 0.1626860857706326,
+      "ci95_per_10k_candidates": [
+        -0.4625455215065911,
+        0.7879176930478562
+      ]
+    },
+    "uplift_highest": {
+      "additional_users": 270000,
+      "groups": {
+        "control": {
+          "users": 41303,
+          "converted_users": 17,
+          "conversion_rate": 0.00041159237827760695
+        },
+        "eligible": {
+          "users": 228697,
+          "converted_users": 107,
+          "conversion_rate": 0.00046786796503670795
+        }
+      },
+      "per_10k_selected": 0.5627558675910099,
+      "ci95_per_10k_selected": [
+        -1.5848472629493577,
+        2.710358998131378
+      ],
+      "per_10k_candidates": 0.16882676027730298,
+      "ci95_per_10k_candidates": [
+        -0.47545417888480734,
+        0.8131076994394133
+      ]
+    }
+  },
+  "notes": [
+    "Random targeting uses the expected composition of a uniform draw, not one sampled list.",
+    "Each estimate compares original eligible and control assignments within the relevant users. Marginal effects are estimated directly on the newly selected users.",
+    "Approximate pointwise 95% intervals condition on the trained models and selected sets; paired policy contrasts account for shared users. No simultaneous coverage adjustment.",
+    "Effects refer to the released benchmark sample, not the original campaign population."
+  ]
+}

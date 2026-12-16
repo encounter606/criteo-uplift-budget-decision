@@ -1,0 +1,40 @@
+{
+  "selected_source": "criteo_uplift_v2_1",
+  "sources": [
+    {
+      "id": "criteo_uplift_v2_1",
+      "status": "selected",
+      "corporate_catalog": "https://ailab.criteo.com/ressources/",
+      "corporate_description": "https://ailab.criteo.com/criteo-uplift-prediction-dataset/",
+      "official_dataset": "https://huggingface.co/datasets/criteo/criteo-uplift",
+      "file_page": "https://huggingface.co/datasets/criteo/criteo-uplift/blob/main/criteo-research-uplift-v2.1.csv.gz",
+      "download_url": "https://huggingface.co/datasets/criteo/criteo-uplift/resolve/main/criteo-research-uplift-v2.1.csv.gz",
+      "mirror_url": "https://hf-mirror.com/datasets/criteo/criteo-uplift/resolve/main/criteo-research-uplift-v2.1.csv.gz",
+      "publisher_sha256": "2716e1bf0fd157a93b5bf86924d9088419dfbac2022c6cd90030220634f616dc",
+      "byte_count": 311422618,
+      "row_count": 13979592,
+      "column_count": 16,
+      "license": "CC BY-NC-SA 4.0",
+      "limitation": "Non-uniform subsampling and anonymization prevent recovering the original real-world incrementality level."
+    },
+    {
+      "id": "mt_lift",
+      "status": "not_selected",
+      "reason": "Download not verifiable; arXiv version withdrawn; unresolved treatment distribution question in repository issues.",
+      "homepage": "https://mtdjdsp.github.io/MT-LIFT/",
+      "repository": "https://github.com/MTDJDSP/MT-LIFT",
+      "paper_status": "https://arxiv.org/abs/2402.03379"
+    },
+    {
+      "id": "hillstrom",
+      "status": "backup_candidate",
+      "url": "https://blog.minethatdata.com/2008/03/minethatdata-e-mail-analytics-and-data.html?m=0"
+    },
+    {
+      "id": "tianchi_o2o",
+      "status": "not_selected",
+      "reason": "Random assignment not verified.",
+      "url": "https://tianchi.aliyun.com/dataset/59"
+    }
+  ]
+}

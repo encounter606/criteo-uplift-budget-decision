@@ -1,0 +1,69 @@
+{
+  "data": "data/model_splits/validation.sqlite",
+  "candidates": 300000,
+  "selected_per_policy": 60000,
+  "coverage": 0.2,
+  "shared_selected_users": 15998,
+  "tie_seed": 20261123,
+  "f0_lowest": {
+    "groups": {
+      "control": {
+        "users": 9348,
+        "converted_users": 19,
+        "conversion_rate": 0.0020325203252032522
+      },
+      "eligible": {
+        "users": 50652,
+        "converted_users": 94,
+        "conversion_rate": 0.0018558003632630497
+      }
+    },
+    "per_10k_selected": -1.767199619402025,
+    "ci95_per_10k_selected": [
+      -11.636664461726648,
+      8.102265222922599
+    ],
+    "per_10k_candidates": -0.353439923880405,
+    "ci95_per_10k_candidates": [
+      -2.32733289234533,
+      1.6204530445845198
+    ]
+  },
+  "conversion_score_highest": {
+    "groups": {
+      "control": {
+        "users": 8629,
+        "converted_users": 76,
+        "conversion_rate": 0.008807509560783406
+      },
+      "eligible": {
+        "users": 51371,
+        "converted_users": 706,
+        "conversion_rate": 0.01374316248467034
+      }
+    },
+    "per_10k_selected": 49.35652923886934,
+    "ci95_per_10k_selected": [
+      27.220254004796995,
+      71.4928044729417
+    ],
+    "per_10k_candidates": 9.87130584777387,
+    "ci95_per_10k_candidates": [
+      5.444050800959399,
+      14.29856089458834
+    ]
+  },
+  "conversion_model_minus_f0": {
+    "per_10k_selected": 51.12372885827137,
+    "ci95_per_10k_selected": [
+      31.28040060533943,
+      70.96705711120332
+    ],
+    "per_10k_candidates": 10.224745771654275,
+    "ci95_per_10k_candidates": [
+      6.256080121067887,
+      14.193411422240663
+    ]
+  },
+  "ci_method": "Normal approximation, treating selections and coverage as fixed. Policy contrast uses shared row-level residuals to account for overlapping selections."
+}

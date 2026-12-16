@@ -1,0 +1,25 @@
+# Raw data and generated databases (download via scripts/download_criteo.ps1)
+data/raw/
+data/sample/
+data/model_splits/
+*.csv
+*.csv.gz
+*.part
+*.sqlite
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets
+.streamlit/secrets.toml

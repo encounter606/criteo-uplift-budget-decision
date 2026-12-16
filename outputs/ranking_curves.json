@@ -1,0 +1,22 @@
+{
+  "sample": "locked test split, post-hoc descriptive evaluation, no refit",
+  "rows": 900000,
+  "definition": "Fractional coverage axis. G(k)=k*(rate_T-rate_C); Q(k)=events_T-n_T*rate_C. Integrate G and random-diagonal-adjusted Q by trapezoids, aggregating ties. No perfect-model normalization. Undefined prefix rates set to zero.",
+  "results": {
+    "f0_lowest": {
+      "auuc_raw": 686.1017338882688,
+      "qini_above_random": 137.28180950828812,
+      "full_gain": 1049.5774354245737
+    },
+    "conversion_highest": {
+      "auuc_raw": 954.2108742385576,
+      "qini_above_random": 368.0060714186144,
+      "full_gain": 1049.5774354245737
+    },
+    "uplift_highest": {
+      "auuc_raw": 920.5033975686849,
+      "qini_above_random": 339.2804718129945,
+      "full_gain": 1049.5774354245737
+    }
+  }
+}
