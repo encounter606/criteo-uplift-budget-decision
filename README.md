@@ -1,5 +1,7 @@
 # 预算约束下的广告增量评估与分层投放决策
 
+**[▶ 在线体验交互式决策沙盘（Streamlit Live Demo）](https://criteo-uplift-budget-decision-jjo6eck2zxa6t2kqtazhfy.streamlit.app/)**
+
 基于 [Criteo Uplift v2.1](https://huggingface.co/datasets/criteo/criteo-uplift) 公开随机实验数据（13,979,592 条记录），回答一个完整的广告预算问题：
 
 1. 开放广告投放资格，整体能带来多少额外转化？
@@ -34,6 +36,8 @@
 ![渠道切换敏感性](outputs/figures/03_channel_switch_sensitivity.png)
 
 ## 交互式决策沙盘
+
+- **在线访问**：https://criteo-uplift-budget-decision-jjo6eck2zxa6t2kqtazhfy.streamlit.app/
 
 `app.py` 是一个 Streamlit 看板，只读取预聚合结果 `outputs/dashboard_summary.json`，无需原始数据即可运行：
 
